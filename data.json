@@ -1,0 +1,49 @@
+{
+  "genes": [
+    "Gene A",
+    "Gene B",
+    "Gene C",
+    "Gene D"
+  ],
+  "group_a": [
+    [
+      14,
+      3,
+      8,
+      5
+    ],
+    [
+      12,
+      4,
+      7,
+      6
+    ],
+    [
+      16,
+      3,
+      9,
+      4
+    ]
+  ],
+  "group_b": [
+    [
+      4,
+      11,
+      8,
+      8
+    ],
+    [
+      5,
+      13,
+      10,
+      7
+    ],
+    [
+      6,
+      12,
+      9,
+      9
+    ]
+  ],
+  "_provenance": "Fictional data for education — not measurements"
+}
